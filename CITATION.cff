@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with the void-finder and model papers listed in the README."
+title: "Cosmological parameter inference from the void size function: validation of BitVF on the Aletheia simulations (MSc thesis code)"
+authors:
+  - family-names: "Kommireddy"
+    given-names: "Arun Mitra"
+    affiliation: "BITS Pilani"
+repository-code: "https://github.com/stardust2443/cosmology_thesis"
+license: MIT
+date-released: "2026-11-08"
+keywords:
+  - cosmic voids
+  - void size function
+  - BitVF
+  - cosmological parameter inference
+  - N-body simulations

@@ -109,6 +109,13 @@ Diagnosing theoretical compatibility between the Jennings $V_{\mathrm{dn}}$ mode
 * **Languages & Compilers:** Python $\ge 3.10$, Clang / GCC $\ge 11$ (C++17)
 * **Core Libraries:** `CosmoBolognaLib V5`, `numpy`, `scipy`, `matplotlib`, `getdist`
 
+### Repository layout
+* `void_analysis/` — Python pipeline (`scripts/`), cleaned void catalogues (`data/cleaned/`), thesis LaTeX and figures
+* `cbl_drivers/` — CosmoBolognaLib C++ drivers for BitVF and an example `.ini` parameter file
+* `cluster/` — SLURM job scripts for the BitVF runs
+* `growth_demo/` — first CBL exercise: linear growth history and its plot
+* `tests/` — pytest checks run by GitHub Actions on every push (`pip install -r requirements.txt && python -m pytest -q tests`)
+
 ## Quick Reproduction:
 ### 1. Clone repository
 git clone https://github.com/stardust2443/cosmology_thesis  

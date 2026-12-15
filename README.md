@@ -113,6 +113,7 @@ Diagnosing theoretical compatibility between the Jennings $V_{\mathrm{dn}}$ mode
 * `void_analysis/` — Python pipeline (`scripts/`), cleaned void catalogues (`data/cleaned/`), thesis LaTeX and figures
 * `cbl_drivers/` — CosmoBolognaLib C++ drivers for BitVF and an example `.ini` parameter file
 * `cluster/` — SLURM job scripts for the BitVF runs
+* `growth_demo/` — first CBL exercise: linear growth history and its plot
 * `tests/` — pytest checks run by GitHub Actions on every push (`pip install -r requirements.txt && python -m pytest -q tests`)
 
 ## Quick Reproduction:
